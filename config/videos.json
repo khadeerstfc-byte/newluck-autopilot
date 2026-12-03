@@ -1,0 +1,32 @@
+{
+  "_help": "Videos the AI can send on WhatsApp. Each video: MP4, under 16 MB. Either put the file in public/videos/ and write its name in \"file\", OR give a public direct link in \"url\". 'about' tells the AI what the video shows; 'keywords' are the customer needs it fits. Add as many as you like; set active:false to stop sending one.",
+  "videos": [
+    {
+      "id": "rental_kannada_reel",
+      "title": "NEWLUCK food truck on rent (Kannada)",
+      "about": "Real footage of a NEWLUCK food truck available on rent, with Kannada voice-over",
+      "keywords": ["rent", "rental", "hire", "lease", "kannada", "food truck", "canteen"],
+      "file": "NEWLUCK_Rental_R1_real_kannada_reel.mp4",
+      "caption": "NEWLUCK food truck on rent 🚚",
+      "active": true
+    },
+    {
+      "id": "rental_bannur_reel",
+      "title": "NEWLUCK rental food truck, Bannur",
+      "about": "Short reel of a NEWLUCK rental food truck at Bannur",
+      "keywords": ["rent", "rental", "hire", "bannur", "mysuru", "mysore", "food truck", "canteen"],
+      "file": "NEWLUCK_Rental_R2_ai_bannur_reel.mp4",
+      "caption": "Start your food business with a NEWLUCK rental truck 🚚",
+      "active": true
+    },
+    {
+      "id": "example_new_build",
+      "title": "EXAMPLE: new food truck build (replace with your video)",
+      "about": "How we build a new food truck / canteen from chassis to kitchen",
+      "keywords": ["buy", "new", "build", "custom", "price", "ace", "canteen", "kitchen"],
+      "file": "",
+      "caption": "A NEWLUCK food truck we built",
+      "active": false
+    }
+  ]
+}
