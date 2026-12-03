@@ -1,21 +1,16 @@
-# One-click deploy on Render.com (Blueprint). Needs a paid "Starter" instance so it never sleeps
-# and a disk so leads survive restarts.
+# One-click deploy on Render.com (Blueprint).
 services:
   - type: web
     name: lead-autopilot
     runtime: node
-    plan: starter
+    # Free plan for now. To upgrade: add a card in Render Billing, set this to "starter",
+    # and add back a disk (mountPath /var/data) with DATA_DIR=/var/data.
+    plan: free
     region: singapore
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /health
-    disk:
-      name: lead-data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
-      - key: DATA_DIR
-        value: /var/data
       - key: NODE_VERSION
         value: "20"
       - key: WEBHOOK_SECRET
