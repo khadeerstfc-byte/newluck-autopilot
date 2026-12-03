@@ -1,0 +1,54 @@
+# One-click deploy on Render.com (Blueprint). Needs a paid "Starter" instance so it never sleeps
+# and a disk so leads survive restarts.
+services:
+  - type: web
+    name: lead-autopilot
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    disk:
+      name: lead-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+      - key: NODE_VERSION
+        value: "20"
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: BUSINESS_NAME
+        value: NEWLUCK Food Trucks
+      - key: BUSINESS_WHATSAPP_NUMBER
+        value: "919945885000"
+      - key: GOOGLE_SHEET_WEBHOOK_URL
+        sync: false
+      - key: SALES_TEAM
+        sync: false
+      - key: GOOGLE_SHEET_SECRET
+        generateValue: true
+      - key: PUBLIC_URL
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: AISENSY_API_KEY
+        sync: false
+      - key: AISENSY_PROJECT_ID
+        sync: false
+      - key: AISENSY_PROJECT_API_PWD
+        sync: false
+      - key: META_VERIFY_TOKEN
+        sync: false
+      - key: META_APP_SECRET
+        sync: false
+      - key: META_PAGE_ACCESS_TOKEN
+        sync: false
+      - key: GOOGLE_ADS_WEBHOOK_KEY
+        sync: false
+      - key: INDIAMART_CRM_KEY
+        sync: false

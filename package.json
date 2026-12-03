@@ -1,0 +1,19 @@
+{
+  "name": "lead-autopilot",
+  "version": "1.0.0",
+  "description": "Collects leads from Meta (Facebook/Instagram), Google Ads, Justdial, IndiaMART and your website, chats with them on WhatsApp (AiSensy) using Claude AI, and sends hot leads to your sales team.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/simulate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
