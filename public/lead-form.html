@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enquiry Form</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--text:#1d2330;--line:#d0d5dd;--accent:#16a34a}
+  @media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1e24;--text:#e6e8eb;--line:#3a404a}}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,sans-serif;padding:16px}
+  form{max-width:420px;margin:24px auto;background:var(--card);padding:20px;border-radius:12px;border:1px solid var(--line)}
+  h1{font-size:20px;margin:0 0 14px}
+  label{display:block;font-size:14px;margin:10px 0 4px}
+  input,textarea{width:100%;box-sizing:border-box;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:transparent;color:inherit}
+  button{margin-top:16px;width:100%;padding:12px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:600;font-size:16px}
+  .hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<!-- Copy this <form> into your website. If your site is on another domain, change action to
+     https://YOUR-SERVER/webhooks/website -->
+<form method="post" action="/webhooks/website">
+  <h1>Get a quote on WhatsApp</h1>
+  <label>Name</label><input name="name" required>
+  <label>WhatsApp number</label><input name="phone" type="tel" required placeholder="98XXXXXXXX">
+  <label>City</label><input name="city">
+  <label>What do you need?</label><input name="product" placeholder="Product / service">
+  <label>Details (quantity, timeline…)</label><textarea name="message" rows="3"></textarea>
+  <input class="hp" name="company_website" tabindex="-1" autocomplete="off">
+  <button type="submit">Send enquiry</button>
+</form>
+</body>
+</html>
